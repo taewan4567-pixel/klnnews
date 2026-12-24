@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>응원 구독 - 케이라이프뉴스</title><meta name="description" content="기사는 모두 무료입니다. 매달 응원 구독으로 케이라이프뉴스를 도와주세요.">
+<style>
+:root{--ink:#111827;--navy:#0b2a5b;--red:#c8102e;--line:#e5e7eb;--muted:#6b7280;--bg:#ffffff}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Malgun Gothic","Apple SD Gothic Neo",sans-serif;color:var(--ink);background:var(--bg);font-size:17px;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+.topbar{border-bottom:1px solid var(--line);font-size:13px;color:var(--muted)}
+.topbar .wrap{display:flex;justify-content:space-between;padding:6px 20px}
+header.mast{padding:22px 0 14px;border-bottom:3px solid var(--navy)}
+header.mast .wrap{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:14px}
+.logo .mark{background:var(--navy);color:#fff;font-weight:900;font-size:30px;letter-spacing:2px;padding:6px 12px;line-height:1}
+.logo .mark b{color:#ff4d5e}
+.logo .name{font-family:"Batang","Noto Serif KR",serif;font-size:34px;font-weight:700;letter-spacing:-1px}
+.logo .sub{font-size:13px;color:var(--muted);letter-spacing:1px}
+.search{border:1px solid var(--line);padding:8px 12px;min-width:220px;color:var(--muted);font-size:14px}
+nav.menu{border-bottom:1px solid var(--line);background:#fff;position:sticky;top:0}
+nav.menu .wrap{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
+nav.menu .wrap::-webkit-scrollbar{display:none}
+nav.menu a{padding:12px 14px;font-weight:700;font-size:16px;white-space:nowrap}
+nav.menu a.on{color:var(--red);border-bottom:3px solid var(--red)}
+.breaking{background:#fff5f5;border-bottom:1px solid #fde2e2;font-size:15px}
+.breaking .wrap{display:flex;gap:10px;padding:8px 20px}
+.breaking span{background:var(--red);color:#fff;font-weight:700;padding:0 8px;font-size:13px}
+main{padding:22px 0}
+.grid{display:grid;grid-template-columns:2fr 1fr;gap:28px}
+.photo{background:#d9dee7;display:flex;align-items:center;justify-content:center;color:#64748b;font-size:14px}
+.lead .photo{height:340px}
+.lead h1{font-family:"Batang","Noto Serif KR",serif;font-size:30px;line-height:1.35;margin:14px 0 8px}
+.lead p{color:#374151;margin:0}
+.meta{font-size:13px;color:var(--muted);margin-top:8px}
+.tag{display:inline-block;font-size:12px;font-weight:700;color:var(--red);margin-bottom:4px}
+.side h3,.sec h2{font-size:18px;border-bottom:2px solid var(--ink);padding-bottom:6px;margin:0 0 10px}
+.side ol{margin:0;padding-left:20px}
+.side li{padding:8px 0;border-bottom:1px solid var(--line);font-weight:600}
+.video{margin-top:20px}
+.video .photo{height:170px;background:#111827;color:#e5e7eb;position:relative}
+.video .photo:after{content:"▶";position:absolute;font-size:34px;color:#fff}
+.secs{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:34px}
+.card{padding:10px 0;border-bottom:1px solid var(--line)}
+.card .photo{height:140px;margin-bottom:8px}
+.card h4{margin:0;font-size:17px;line-height:1.45}
+.ad{border:1px dashed #cbd5e1;padding:14px;text-align:center;color:var(--muted);font-size:13px;margin:30px 0}
+footer{background:#0f172a;color:#cbd5e1;font-size:13px;margin-top:40px}
+footer .wrap{padding:24px 20px}
+footer .fname{color:#fff;font-weight:800;font-size:18px;margin-bottom:8px}
+footer .links a{margin-right:14px;color:#fff}
+footer .info{margin-top:10px;line-height:1.9}
+.todo{color:#fbbf24}
+.launch{padding:56px 0 40px;max-width:760px}.launch h1{font-family:"Batang","Noto Serif KR",serif;font-size:34px;line-height:1.35;margin:8px 0 16px}.launch p{color:#374151;font-size:18px}.cats{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0}.cats a{display:inline-block;border:1px solid var(--line);padding:6px 12px;font-weight:700;font-size:15px}.box{background:#f8fafc;border-left:4px solid var(--navy);padding:16px 18px;font-size:16px}
+@media (max-width:820px){.grid,.secs{grid-template-columns:1fr}.lead .photo{height:220px}.lead h1{font-size:24px}.logo .name{font-size:26px}.search{display:none}}
+
+.article{max-width:760px;padding:30px 0 10px}
+.article .cat{color:var(--red);font-weight:700;font-size:14px}
+.article h1{font-family:'Batang','Noto Serif KR',serif;font-size:32px;line-height:1.35;margin:8px 0 12px}
+.article .sub{font-size:19px;font-weight:700;color:#374151;margin:0 0 14px;border-left:4px solid var(--navy);padding-left:12px}
+.article .by{font-size:14px;color:var(--muted);border-bottom:1px solid var(--line);padding-bottom:14px;margin-bottom:22px}
+.article p{font-size:18px;line-height:1.85;margin:0 0 18px}
+.article h2{font-size:21px;margin:30px 0 14px}
+.article figure{margin:24px 0}.article figure img{width:100%;height:auto;display:block}
+.article figcaption{font-size:14px;color:var(--muted);margin-top:8px}
+.article .src{font-size:14px;color:var(--muted);border-top:1px solid var(--line);padding-top:14px}
+.newslist{padding:30px 0}.newslist h2{font-size:20px;border-bottom:2px solid var(--ink);padding-bottom:6px;margin:0 0 6px}
+.nitem{display:grid;grid-template-columns:240px 1fr;gap:20px;padding:18px 0;border-bottom:1px solid var(--line)}
+.nitem img{width:100%;height:150px;object-fit:cover}.nitem .cat{color:var(--red);font-weight:700;font-size:13px}
+.nitem h3{font-family:'Batang','Noto Serif KR',serif;font-size:23px;line-height:1.4;margin:4px 0 8px}.nitem p{margin:0;color:#4b5563;font-size:16px}
+@media (max-width:820px){.nitem{grid-template-columns:1fr}.nitem img{height:190px}.article h1{font-size:25px}}
+.empty{color:var(--muted);font-size:17px;padding:30px 0}.ytbtn{display:inline-block;background:#c8102e;color:#fff;font-weight:700;padding:12px 20px}</style>
+<link rel="canonical" href="https://klnnews.co.kr/support.html"><meta name="robots" content="noindex"><meta property="og:type" content="website"><meta property="og:title" content="응원 구독 - 케이라이프뉴스"><meta property="og:description" content="기사는 모두 무료입니다. 매달 응원 구독으로 케이라이프뉴스를 도와주세요."><meta property="og:url" content="https://klnnews.co.kr/support.html"><meta property="og:site_name" content="케이라이프뉴스"><meta property="og:image" content="https://klnnews.co.kr/images/kln-og.png"><meta property="og:locale" content="ko_KR"><link rel="alternate" type="application/rss+xml" title="케이라이프뉴스 RSS" href="https://klnnews.co.kr/rss.xml"><link rel="icon" href="/favicon.ico"><link rel="stylesheet" href="/kln.css"><style>
+.sp{max-width:640px;margin:0 auto;padding:18px 0 10px}
+.sp h1{font-family:"Batang","Noto Serif KR",serif;font-size:27px;line-height:1.35;margin:2px 0 8px;word-break:keep-all}
+.sp h2{font-size:20px;margin:26px 0 10px;border-bottom:2px solid #111827;padding-bottom:5px}
+.sp p,.sp li{font-size:17px;line-height:1.7;word-break:keep-all}
+.sp .lead2{font-weight:700;margin:0 0 14px}
+.pay{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:0 0 12px}
+.pay label,.how label{display:block;border:2px solid #cbd5e1;border-radius:8px;text-align:center;padding:12px 4px;font-weight:800;font-size:18px;cursor:pointer}
+.pay small{display:block;font-weight:400;font-size:13px;color:#4b5563}
+.pay input,.how input{position:absolute;opacity:0}
+.pay label:has(input:checked),.how label:has(input:checked){border-color:#c8102e;background:#fff5f5}
+.pay label:has(input:focus-visible),.how label:has(input:focus-visible){outline:3px solid #0b2a5b}
+.how{display:grid;gap:8px}.how label{text-align:left;padding:11px 14px;font-size:17px}
+.fact{width:100%;border-collapse:collapse;font-size:16px;margin:0 0 14px}
+.fact th,.fact td{border-bottom:1px solid #e5e7eb;padding:8px 6px;text-align:left;vertical-align:top;word-break:keep-all}
+.fact th{width:92px;color:#0b2a5b}
+.go{display:block;width:100%;border:0;background:#0b2a5b;color:#fff;font-weight:800;font-size:19px;padding:15px;border-radius:8px;cursor:pointer;font-family:inherit}
+.sp .fld{display:block;font-weight:700;font-size:16px;margin:12px 0 4px}
+.sp input[type=text],.sp input[type=email],.sp input[type=tel]{width:100%;font-size:18px;padding:11px;border:1px solid #64748b;border-radius:6px;font-family:inherit}
+.ag{display:flex;gap:9px;align-items:flex-start;font-size:16px;line-height:1.55;margin:10px 0}
+.ag input{width:22px;height:22px;flex:0 0 22px;margin-top:2px}
+.sum{background:#f1f5fb;border-left:5px solid #0b2a5b;padding:11px 14px;font-size:17px;margin:12px 0}
+.okb{border:2px solid #0b2a5b;border-radius:10px;padding:18px;margin:6px 0 14px}
+.step{display:none}.step.on{display:block}
+</style></head>
+<body>
+<div class="topbar"><div class="wrap"><span id="today"></span><a href="http://pf.kakao.com/_UENNX/chat" target="_blank" rel="noopener">카톡 제보 · 광고문의</a></div></div>
+<header class="mast"><div class="wrap">
+  <a class="logo" href="/"><span class="mark">K<b>L</b>N</span><span><div class="name">케이라이프뉴스</div><div class="sub">K-LIFE NEWS · 생활이 보이는 뉴스</div></span></a>
+  <div class="search">기사 검색</div>
+</div></header>
+<nav class="menu"><div class="wrap"><a href="/">전체</a><a href="/category/incident.html">사건사고</a><a href="/category/daegu.html">대구·경북</a><a href="/category/travel.html">관광·여행</a><a href="/category/health.html">의료·건강</a><a href="/category/senior.html">시니어</a><a href="/category/food.html">맛집</a><a href="/category/column.html">칼럼</a><a href="/ask.html">물어보세요</a><a href="/category/video.html">KLN 영상</a></div></nav><main class="wrap"><div class="sp">
+<section class="step on" id="s1">
+<div class="tag">독자 구독</div><h1>케이라이프뉴스 응원 구독</h1>
+<p class="lead2">기사는 누구나 무료로 봅니다. 응원 구독자께는 매주 한 번 주간 소식지를 메일로 보내 드립니다.</p>
+<div class="pay" role="radiogroup" aria-label="금액 고르기">
+<label><input type="radio" name="amt" value="3000">3,000원<small>매달</small></label>
+<label><input type="radio" name="amt" value="5000" checked>5,000원<small>매달</small></label>
+<label><input type="radio" name="amt" value="10000">10,000원<small>매달</small></label></div>
+<table class="fact">
+<tr><th>받는 것</th><td>주간 소식지(메일, 매주 1회). 세 금액 모두 내용은 같습니다.</td></tr>
+<tr><th>제공 기간</th><td>결제한 날부터 한 달</td></tr>
+<tr><th>결제일</th><td>처음 신청한 날과 같은 날짜에 매달 자동 결제</td></tr>
+<tr><th>해지</th><td>언제든 가능, 해지하면 다음 달부터 결제되지 않습니다.</td></tr></table>
+<button class="go" onclick="go('s2')">응원 구독 신청</button>
+<h2 id="refund">해지와 환불</h2>
+<ul>
+<li><b>전액 환불:</b> 결제한 날부터 7일 안이고 소식지를 아직 받지 않았으면 전액 돌려드립니다.</li>
+<li><b>중간에 그만둘 때:</b> 해지하면 다음 결제부터 멈춥니다. 이번 달 환불을 원하시면 남은 날짜만큼 계산해 돌려드립니다.</li>
+<li><b>저희 잘못일 때:</b> 소식지를 보내지 못했거나 잘못 결제됐으면 그 달 금액을 전액 돌려드립니다.</li>
+<li><b>신청 방법:</b> 구독 확인 메일의 「구독 해지」, 전화 1844-0625, 메일 klnlifenews@gmail.com, 카카오톡 채널 「케이라이프뉴스」</li>
+<li><b>걸리는 시간:</b> 해지는 신청한 날 처리하고, 환불은 확인 뒤 3영업일 안에 카드 결제를 취소합니다. 카드사에 따라 며칠 더 걸릴 수 있습니다.</li>
+<li><b>금액이 바뀔 때:</b> 30일 전에 메일로 알리고 동의를 받습니다. 동의하지 않으면 결제하지 않습니다.</li>
+</ul>
+<p>응원 구독은 소식지를 받는 유료 상품입니다. 기부금이 아니므로 기부금 영수증은 나가지 않습니다. 구독 여부는 기사 내용에 영향을 주지 않습니다.</p>
+</section>
+<section class="step" id="s2">
+<h1>구독 신청</h1><div class="sum" id="sum2"></div>
+<label class="fld" for="nm">이름</label><input type="text" id="nm" autocomplete="name">
+<label class="fld" for="em">소식지 받을 메일</label><input type="email" id="em" autocomplete="email">
+<label class="fld" for="ph">휴대폰 번호</label><input type="tel" id="ph" autocomplete="tel">
+<h2>결제 방법</h2><div class="how">
+<label><input type="radio" name="how" value="bill" checked>매달 자동 결제 (카드 등록)</label>
+<label><input type="radio" name="how" value="one">이번 달만 한 번 결제</label></div>
+<label class="ag"><input type="checkbox" id="g1"><span>개인정보(이름·메일·휴대폰) 이용에 동의합니다. 구독이 끝나면 법에서 정한 보관 기간 뒤 지웁니다.</span></label>
+<label class="ag"><input type="checkbox" id="g2"><span id="g2t"></span></label>
+<button class="go" id="payb">카드 등록하기</button><p id="msg" role="alert" style="color:#c8102e;font-weight:700"></p>
+</section>
+<section class="step" id="s3">
+<h1 id="dt"></h1><div class="okb"><table class="fact" id="df" style="margin:0"></table></div>
+<p id="dp"></p>
+<a class="go" style="text-align:center" href="/">기사 보러 가기</a>
+</section>
+</div></main><footer><div class="wrap">
+  <div class="fname">케이라이프뉴스 (K-Life News)</div>
+  <a class="kln-kakao" href="https://pf.kakao.com/_UENNX/friend" target="_blank" rel="noopener" style="display:inline-block;margin:4px 0 6px;padding:9px 16px;border-radius:8px;background:#FEE500;color:#191919;font-weight:800;font-size:15px;text-decoration:none">카카오톡 채널 추가하고 새 소식 받기</a>
+  
+  <div class="info">
+    제호: 케이라이프뉴스 · 등록번호: 대구, 아00585 · 등록일: 2026년 12월 7일<br>
+    발행인·편집인: <a href="/reporter/limtaewan.html" style="color:#fff;text-decoration:underline">임태완</a> · 청소년보호책임자: 임태완 · 발행연월일: 기사마다 표기<br>
+    발행소: 대구광역시 수성구 명덕로 414, 13층 1301호 · 전화: 1844-0625 · 카카오톡 채널: <a href="http://pf.kakao.com/_UENNX" target="_blank" rel="noopener" style="color:#fff;text-decoration:underline">케이라이프뉴스</a> · 메일: klnlifenews@gmail.com<br>
+    운영: 올라M&amp;P솔루션 · 사업자등록번호 843-32-01668 · 대표 임태완 · 통신판매업 신고 제2026-대구수성구-1305호<br>
+    © 케이라이프뉴스. 모든 기사의 무단 전재와 재배포를 금합니다.
+  </div>
+</div></footer>
+<script>
+const d=new Date();const s=`${d.getFullYear()}년 ${d.getMonth()+1}월 ${d.getDate()}일 ${"일월화수목금토"[d.getDay()]}요일`;
+document.getElementById('today').textContent=s;
+document.querySelectorAll('.d').forEach(e=>e.textContent=`${d.getFullYear()}.${String(d.getMonth()+1).padStart(2,'0')}.${String(d.getDate()).padStart(2,'0')}`);
+</script>
+<script src="https://cdn.portone.io/v2/browser-sdk.js"></script>
+<script>
+const $=q=>document.querySelector(q),Q=new URLSearchParams(location.search);
+const won=n=>Number(n).toLocaleString('ko-KR')+'원',val=n=>document.querySelector('input[name='+n+']:checked').value;
+const REVIEW=Q.get('kpn')==='1'||location.hostname==='127.0.0.1';
+const STORE='store-155e4f1c-88c5-48d2-8c68-3d19503078ee',TESTCH='channel-key-72834ba8-1017-4bee-8a9a-d90dfdcbc92c',BILLCH=Q.get('ch')||'channel-key-94b6fe9e-c2ae-4ad1-ac29-a5eb9382a909';
+function day(){return new Date().getDate()}
+function paint(){const b=val('how')==='bill',a=won(val('amt'));
+$('#sum2').innerHTML=b?`<b>매달 ${a}</b><br>오늘 첫 결제, 다음 달부터 매달 ${day()}일에 자동 결제`:`<b>${a}</b><br>오늘 한 번만 결제, 자동 결제 없음`;
+$('#g2t').textContent=b?`매달 ${day()}일에 ${a}이 자동으로 결제되는 것과 해지·환불 규정에 동의합니다. (그달에 ${day()}일이 없으면 말일에 결제)`:`${a} 결제와 환불 규정에 동의합니다.`;
+$('#payb').textContent=b?'카드 등록하기':'카드로 결제하기'}
+function go(i){document.querySelectorAll('.step').forEach(x=>x.classList.toggle('on',x.id===i));paint();scrollTo(0,0)}
+function done(b){const a=won(val('amt'));$('#dt').textContent=b?'카드 등록과 첫 결제가 끝났습니다':'결제가 끝났습니다';
+$('#df').innerHTML=`<tr><th>상품</th><td>케이라이프뉴스 응원 구독</td></tr><tr><th>금액</th><td>${b?'매달 ':''}${a}</td></tr>`+(b?`<tr><th>다음 결제</th><td>다음 달 ${day()}일, 그 뒤 매달 ${day()}일</td></tr>`:'<tr><th>자동 결제</th><td>없음</td></tr>')+`<tr><th>${b?"해지·환불":"환불"}</th><td>${b?"확인 메일의 「구독 해지」 또는 1844-0625":"1844-0625, klnlifenews@gmail.com"}</td></tr>`;
+$('#dp').textContent='적어 주신 메일로 구독 확인 메일을 보내 드립니다. 고맙습니다.';go('s3')}
+document.querySelectorAll('input[type=radio]').forEach(r=>r.onchange=paint);
+$('#payb').onclick=async()=>{const b=val('how')==='bill';$('#msg').textContent='';
+if(!$('#nm').value||!$('#em').value||!$('#ph').value){$('#msg').textContent='이름, 메일, 휴대폰 번호를 적어 주세요.';return}
+if(!$('#g1').checked||!$('#g2').checked){$('#msg').textContent='두 가지 동의에 표시해 주세요.';return}
+if(!REVIEW){$('#msg').textContent='카드 결제를 준비하고 있습니다. 준비가 끝나면 신청을 받겠습니다.';return}
+const id='kln'+Date.now(),back=location.origin+location.pathname+'?kpn=1&amt='+val('amt')+'&done='+(b?'bill':'one'),cu={customerId:id,fullName:$('#nm').value,email:$('#em').value,phoneNumber:$('#ph').value.replace(/\D/g,'')};
+try{const r=b?await PortOne.requestIssueBillingKey({storeId:STORE,channelKey:BILLCH,billingKeyMethod:'CARD',issueId:id,issueName:'케이라이프뉴스 응원 구독',customer:cu,redirectUrl:back})
+:await PortOne.requestPayment({storeId:STORE,channelKey:TESTCH,paymentId:id,orderName:'케이라이프뉴스 응원 구독 1개월',totalAmount:Number(val('amt')),currency:'CURRENCY_KRW',payMethod:'CARD',offerPeriod:{range:{from:new Date().toISOString(),to:new Date(new Date().setMonth(new Date().getMonth()+1)).toISOString()}},customer:cu,redirectUrl:back});
+window.lastR=r;if(!r||r.code){$('#msg').textContent='결제가 끝나지 않았습니다. 돈은 나가지 않았습니다.';return}done(b)}catch(e){window.lastE=e;$('#msg').textContent='결제창을 열지 못했습니다. 잠시 뒤 다시 해 주세요.'}};
+if(['3000','5000','10000'].includes(Q.get('amt')))document.querySelector('input[name=amt][value="'+Q.get('amt')+'"]').checked=true;
+paint();if(Q.get('view'))go(Q.get('view'));if(REVIEW&&Q.get('done')){if(Q.get('code')){go('s2');$('#msg').textContent='결제가 끝나지 않았습니다. 돈은 나가지 않았습니다.'}else done(Q.get('done')==='bill')}
+</script></body>
+</html>
