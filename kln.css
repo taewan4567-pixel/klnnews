@@ -89,3 +89,27 @@
 .writer .w-name{font-size:20px;font-weight:800;margin:2px 0}.writer .w-name small{font-size:14px;color:#6b7280;font-weight:600}
 .writer p{margin:4px 0;font-size:15px;color:#374151;line-height:1.65;word-break:keep-all}.writer .w-cnt{font-size:13px;color:#c8102e;font-weight:700}
 @media (max-width:820px){.home-top,.sec-row{grid-template-columns:1fr}.hl-main h1{font-size:25px}.hl-subs{grid-template-columns:1fr 1fr}.hl-subs a:nth-child(3){display:none}.writers{grid-template-columns:1fr}.nitem .th{height:190px}}
+
+/* 12/25 표를 그림 대신 진짜 글자로(.sumtable), 자르지 않는 사진(.fit-contain), 분야 쪽 제목, 없는 주소 안내(.nf) */
+.sumbox{margin:26px 0;max-width:100%}
+.sumtable{width:100%;border-collapse:collapse;border-top:3px solid #0b2a5b;border-bottom:2px solid #0b2a5b;font-size:18px;line-height:1.6}
+.sumtable caption{caption-side:top;text-align:left;font-weight:800;font-size:20px;line-height:1.4;color:#0b2a5b;padding:0 0 10px;word-break:keep-all}
+.sumtable th,.sumtable td{border-bottom:1px solid #cbd5e1;padding:12px;text-align:left;vertical-align:top;word-break:keep-all;overflow-wrap:anywhere}
+.sumtable tbody tr:last-child th,.sumtable tbody tr:last-child td{border-bottom:0}
+.sumtable thead th{background:#0b2a5b;color:#fff;font-weight:800}
+.sumtable tbody th{width:28%;background:#f1f5fb;color:#0b2a5b;font-weight:800}
+.sumtable.cols tbody th{width:32%}
+.sumtable.cols td{white-space:nowrap}
+.article .sumsrc{font-size:14px;line-height:1.6;color:#6b7280;margin:8px 0 0}
+.article h1,.article .sub,.article h2,.article figcaption{word-break:keep-all;overflow-wrap:anywhere}
+.fit-contain,.nitem img.fit-contain{object-fit:contain;background:#111827}
+.newslist h1{font-size:22px;line-height:1.4;border-bottom:2px solid #111827;padding-bottom:6px;margin:0 0 6px}
+.nf{max-width:760px;padding:34px 0 6px}
+.nf h1{font-family:"Batang","Noto Serif KR",serif;font-size:32px;line-height:1.35;margin:0 0 10px;word-break:keep-all}
+.nf p{font-size:19px;line-height:1.7;margin:0 0 18px;word-break:keep-all}
+.nf h2{font-size:19px;margin:30px 0 10px}
+.nf-home{display:inline-block;background:#0b2a5b;color:#fff;font-weight:800;font-size:18px;padding:13px 22px;border-radius:6px}
+.nf-cats{display:flex;flex-wrap:wrap;gap:10px}
+.nf-cats a{border:1px solid #0b2a5b;color:#0b2a5b;font-weight:700;font-size:17px;padding:10px 16px;border-radius:6px}
+@media (max-width:820px){.sumtable{font-size:17px}.sumtable caption{font-size:19px}.sumtable th,.sumtable td{padding:11px 9px}.sumtable tbody th{width:30%}.sumtable.cols{font-size:16px}.sumtable.cols th,.sumtable.cols td{padding:11px 7px}.nf h1{font-size:27px}}
+@media (max-width:380px){.sumtable.cols{font-size:15px}}
